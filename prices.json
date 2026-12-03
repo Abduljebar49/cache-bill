@@ -1,0 +1,21 @@
+{
+  "_source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "_checked": "2026-12-03",
+  "_unit": "USD per million tokens. Re-check on the day you run it: AI prices change often.",
+  "claude-haiku-5-5": {
+    "tiers": [
+      { "upToPromptTokens": 100000, "input": 0.10, "write5m": 0.125, "write1h": 0.20, "read": 0.01, "output": 0.50 },
+      { "upToPromptTokens": null, "input": 0.50, "write5m": 0.625, "write1h": 1.00, "read": 0.05, "output": 2.50 }
+    ]
+  },
+  "claude-sonnet-5-5": {
+    "tiers": [
+      { "upToPromptTokens": null, "input": 2.00, "write5m": 2.50, "write1h": 4.00, "read": 0.10, "output": 10.00 }
+    ]
+  },
+  "claude-opus-5-5": {
+    "tiers": [
+      { "upToPromptTokens": null, "input": 4.00, "write5m": 5.00, "write1h": 8.00, "read": 0.20, "output": 20.00 }
+    ]
+  }
+}

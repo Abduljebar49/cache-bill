@@ -1,0 +1,10 @@
+What does spend-check do, in one sentence?
+Which date formats does it understand?
+How does it decide which column holds the cost?
+What happens to a row it cannot read?
+How does it parse "1.204,50"?
+What exit code does it use when you are over budget?
+How does it work out the provider name?
+Which delimiter does it pick for a file with both commas and semicolons?
+What rule does CLAUDE.md set for changing money parsing?
+Which test covers the $0.00 row?

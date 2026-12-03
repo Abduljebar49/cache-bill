@@ -1,0 +1,1 @@
+{ "name": "cache-bill", "version": "1.0.0", "description": "Measure what Claude API prompt caching actually saves, from real usage numbers", "bin": { "cache-bill": "cache-bill.js" }, "scripts": { "test": "node --test test/*.test.js" }, "license": "MIT" }
